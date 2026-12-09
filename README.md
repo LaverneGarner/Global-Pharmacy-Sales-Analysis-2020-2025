@@ -178,25 +178,25 @@ The analysis was divided into several areas:
 
 \### Executive Overview
 
-!\[Executive Overview] (Power BI/Executive Overview.png)
+!\[Executive Overview] (Power BI/Executiv%20Overview.png)
 
 
 
 \### Medication Performance
 
-!\[Medication Performance] (Power BI/ Medication Performance.png)
+!\[Medication Performance] (Power BI/ Medication%20Performance.png)
 
 
 
 \### Geographical \& Demographical Analysis
 
-!\[Geographical \& Demographical Analysis] (Power BI/ Geographical \& Demographical Analysis.png)
+!\[Geographical \& Demographical Analysis] (Power BI/ Geographical%20\&%20Demographical%20Analysis.png)
 
 
 
 \### Stock \& COVID Analysis
 
-!\[Stock \& COVID Analysis] (Power BI/ Stock \& COVID Analysis.png)
+!\[Stock \& COVID Analysis] (Power BI/ Stock%20\&%20COVID%20Analysis.png)
 
 
 
