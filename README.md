@@ -172,6 +172,34 @@ The analysis was divided into several areas:
 
 
 
+\##  Power BI Dashboard
+
+
+
+\### Executive Overview
+
+!\[Executive Overview] (Power BI/Executive Overview.png)
+
+
+
+\### Medication Performance
+
+!\[Medication Performance] (Power BI/ Medication Performance.png)
+
+
+
+\### Geographical \& Demographical Analysis
+
+!\[Geographical \& Demographical Analysis] (Power BI/ Geographical \& Demographical Analysis.png)
+
+
+
+\### Stock \& COVID Analysis
+
+!\[Stock \& COVID Analysis] (Power BI/ Stock \& COVID Analysis.png)
+
+
+
 The Power BI report presents the analysis through interactive visualisations.
 
 
