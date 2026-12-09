@@ -184,19 +184,19 @@ The analysis was divided into several areas:
 
 \### Medication Performance
 
-!\[Medication Performance] (Power%20BI/ Medication%20Performance.png)
+!\[Medication Performance] (Power%20BI/Medication%20Performance.png)
 
 
 
 \### Geographical \& Demographical Analysis
 
-!\[Geographical \& Demographical Analysis] (Power%20BI/ Geographical%20\&%20Demographical%20Analysis.png)
+!\[Geographical \& Demographical Analysis] (Power%20BI/Geographical%20\&%20Demographical%20Analysis.png)
 
 
 
 \### Stock \& COVID Analysis
 
-!\[Stock \& COVID Analysis] (Power%20BI/ Stock%20\&%20COVID%20Analysis.png)
+!\[Stock \& COVID Analysis] (Power%20BI/Stock%20\&%20COVID%20Analysis.png)
 
 
 
