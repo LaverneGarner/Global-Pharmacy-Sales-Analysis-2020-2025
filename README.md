@@ -178,7 +178,7 @@ The analysis was divided into several areas:
 
 \### Executive Overview
 
-!\[Executive Overview] (Power BI/Executiv%20Overview.png)
+!\[Executive Overview] (Power BI/Executive%20Overview.png)
 
 
 
